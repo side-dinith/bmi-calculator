@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Body Fat Percentage Calculator – U.S. Navy Method</title>
+  <meta name="description" content="Estimate your body fat percentage using the U.S. Navy method. Enter your measurements and receive instant results and fitness guidance.">
+  <link rel="canonical" href="https://bmibody.com/body-fat-calculator.html">
+  <!-- hreflang annotations -->
+  <link rel="alternate" href="https://bmibody.com/body-fat-calculator.html" hreflang="x-default">
+  <link rel="alternate" href="https://bmibody.com/body-fat-calculator.html" hreflang="en">
+  <link rel="alternate" href="https://bmibody.com/body-fat-calculator.html" hreflang="en-US">
+  <link rel="alternate" href="https://bmibody.com/body-fat-calculator.html" hreflang="en-GB">
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <script defer src="script.js"></script>
+  <!-- Google Analytics (GA4) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-J6J2245ZB6"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);} gtag('js', new Date());
+    gtag('config', 'G-J6J2245ZB6');
+  </script>
+  <!-- Ad placement helper -->
+  <script defer src="assets/js/ads.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "BMI Guide", "applicationCategory": "Calculator", "operatingSystem": "All", "url": "https://bmibody.com/body-fat-calculator.html", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I use this BMI calculator?", "acceptedAnswer": {"@type": "Answer", "text": "Enter your weight and height, choose units (metric or imperial), and click Calculate. The tool divides weight by height squared (adjusted for units) to give your BMI and category."}}, {"@type": "Question", "name": "Is BMI accurate for athletes?", "acceptedAnswer": {"@type": "Answer", "text": "BMI does not distinguish between muscle and fat. Athletes and very muscular people may have a higher BMI without having excess body fat. Consider body fat %, waist circumference, and a medical assessment too."}}, {"@type": "Question", "name": "What is a healthy BMI range?", "acceptedAnswer": {"@type": "Answer", "text": "For most adults, 18.5–24.9 is considered a healthy BMI. 25.0–29.9 is overweight, and 30.0+ is obesity. Ranges can vary by population—talk to a healthcare professional for context."}}]}</script>
+
+<meta name="last-updated" content="2025-08-08">
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <a href="index.html" class="logo"><img src="assets/logo.svg" width="132" height="28" alt="BMI Body"/></a>
+      <button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation">☰</button>
+      <nav id="nav-menu" class="nav-menu">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="bmi-info.html">BMI Info</a></li>
+          <li><a href="health-tips.html">Health Tips</a></li>
+          <li><a href="body-fat-calculator.html" class="active">Body Fat %</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <section class="calculator" aria-labelledby="bf-title">
+      <h1 id="bf-title">Body Fat Percentage Calculator</h1>
+      <!-- AD: top-of-content -->
+      <div class="ad-slot ad--top" id="ad-top" data-format="leader">
+        <small>Advertisement</small>
+        <span>Reserved for 728×90 (desktop) / 320×50 (mobile)</span>
+      </div>
+      <p>Use the U.S. Navy method to estimate your body fat percentage based on circumference measurements. This method offers a more refined assessment than BMI, especially for athletes and those with higher muscle mass.</p>
+      <form id="body-fat-form" class="calc-form">
+        <div class="form-row">
+          <label for="bf-gender">Gender</label>
+          <select id="bf-gender" required>
+            <option value="">Select</option>
+            <option value="male">Male</option>
+            <option value="female">Female</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <label for="bf-height">Height</label>
+          <input type="number" id="bf-height" min="0" step="0.1" required placeholder="e.g. 170">
+        </div>
+        <div class="form-row">
+          <label for="bf-waist">Waist Circumference</label>
+          <input type="number" id="bf-waist" min="0" step="0.1" required placeholder="e.g. 80">
+        </div>
+        <div class="form-row" id="hip-row">
+          <label for="bf-hip">Hip Circumference (women only)</label>
+          <input type="number" id="bf-hip" min="0" step="0.1" placeholder="e.g. 95">
+        </div>
+        <div class="form-row">
+          <label for="bf-neck">Neck Circumference</label>
+          <input type="number" id="bf-neck" min="0" step="0.1" required placeholder="e.g. 38">
+        </div>
+        <div class="form-row">
+          <label for="bf-unit">Measurement Unit</label>
+          <select id="bf-unit">
+            <option value="cm">cm</option>
+            <option value="inches">inches</option>
+          </select>
+        </div>
+        <button type="submit" class="btn-primary">Calculate</button>
+      </form>
+      <div id="body-fat-result" class="result" aria-live="polite"></div>
+      <div class="info-section">
+        <h2>Why Body Fat Matters</h2>
+        <p>Body fat percentage is the proportion of your body composed of fat tissue. Unlike BMI, which is based solely on height and weight, body fat percentage provides insight into your body composition. Athletes and physically active individuals often have higher muscle mass, resulting in BMI values that misrepresent their health status. Knowing your body fat percentage helps you tailor your training and nutrition to meet your goals.</p>
+        <p>The U.S. Navy method calculates body fat using easily obtainable measurements. It’s less accurate than methods like DXA scans or hydrostatic weighing but offers a good approximation for home use.</p>
+      </div>
+    </section>
+  
+<!-- AD: in‑article -->
+    <div class="ad-slot" id="ad-in-article" data-format="mrec">
+      <small>Advertisement</small>
+      <span>Reserved for 300×250/336×280</span>
+    </div>
+<!-- Auto-generated FAQ -->
+<section class="faq" aria-labelledby="faq-title">
+  <h2 id="faq-title">BMI Calculator FAQs</h2>
+  <div class="faq-item">
+  <h3>How do I use this BMI calculator?</h3>
+  <p>Enter your weight and height, choose units (metric or imperial), and click Calculate. The tool divides weight by height squared (adjusted for units) to give your BMI and category.</p>
+</div>
+<div class="faq-item">
+  <h3>Is BMI accurate for athletes?</h3>
+  <p>BMI does not distinguish between muscle and fat. Athletes and very muscular people may have a higher BMI without having excess body fat. Consider body fat %, waist circumference, and a medical assessment too.</p>
+</div>
+<div class="faq-item">
+  <h3>What is a healthy BMI range?</h3>
+  <p>For most adults, 18.5–24.9 is considered a healthy BMI. 25.0–29.9 is overweight, and 30.0+ is obesity. Ranges can vary by population—talk to a healthcare professional for context.</p>
+</div>
+</section>
+
+
+<!-- Auto-inserted Related Tools (Internal Linking) -->
+<section class="related-tools" aria-labelledby="related-tools-title">
+  <h2 id="related-tools-title">Related calculators & guides</h2>
+  <ul>
+    <li><a href="index.html">BMI Calculator (standard)</a></li>
+    <li><a href="body-fat-calculator.html">Body Fat Calculator</a></li>
+    <li><a href="bmi-info.html">BMI Information & Guide</a></li>
+    <li><a href="health-tips.html">Healthy Weight Tips</a></li>
+  </ul>
+</section>
+</main>
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 BMI Calculator. All rights reserved.</p>
+      <p class="small-text"><a href="privacy.html">Privacy Policy</a> | <a href="terms.html">Terms of Service</a></p>
+      <p class="disclaimer">Disclaimer: The information provided on this site is for educational purposes only and should not be considered medical advice. Always consult with a healthcare professional.</p>
+    </div>
+  </footer>
+  <!-- Mobile sticky ad -->
+  <div class="sticky-bottom">
+    <div class="ad-slot ad--sticky-mobile" id="ad-sticky-mobile" data-format="leader">
+      <small>Advertisement</small>
+      <span>Reserved for 320×50 mobile sticky</span>
+    </div>
+  </div>
+</body>
+</html>

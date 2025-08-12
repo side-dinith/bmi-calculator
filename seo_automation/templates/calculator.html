@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="{{ lang or 'en' }}">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>{{ title }}</title>
+  <meta name="description" content="{{ meta_description }}"/>
+  <link rel="canonical" href="{{ canonical }}"/>
+  <!-- hreflang scaffold -->
+  <link rel="alternate" href="{{ canonical }}" hreflang="x-default"/>
+  <link rel="alternate" href="{{ canonical }}" hreflang="en"/>
+  <link rel="alternate" href="{{ canonical }}" hreflang="en-US"/>
+  <link rel="alternate" href="{{ canonical }}" hreflang="en-GB"/>
+
+  <!-- (Optional) font preload left to your existing site -->
+  <link rel="stylesheet" href="/assets/css/styles.css"/>
+
+  <meta name="last-updated" content="{{ lastmod }}"/>
+
+  <!-- Breadcrumb JSON-LD -->
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+    {"@type":"ListItem","position":1,"name":"Home","item":"https://bmibody.com/"},
+    {"@type":"ListItem","position":2,"name":"{{ h1 }}","item":"{{ canonical }}"}
+  ]}
+  </script>
+
+  <!-- WebApplication JSON-LD -->
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebApplication","name":"{{ h1 }}","applicationCategory":"Calculator",
+   "operatingSystem":"All","url":"{{ canonical }}","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+  </script>
+
+  <!-- GA4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-J6J2245ZB6"></script>
+  <script>
+    window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date()); gtag('config','G-J6J2245ZB6');
+  </script>
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <a class="logo" href="/"><img src="/assets/logo.svg" width="132" height="28" alt="BMI Body"/></a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="/">Home</a>
+        <a href="/bmi-calculator.html">BMI</a>
+        <a href="/body-fat-calculator.html">Body Fat</a>
+        <a href="/blog.html">Blog</a>
+        <a href="/about.html">About</a>
+        <a href="/contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" style="max-width:1100px">
+    <h1>{{ h1 }}</h1>
+
+    {% if topic == 'bmi' %}
+    <!-- Featured-snippet block -->
+    <div class="formula" aria-label="BMI formula" style="padding:12px;border:1px solid #e2e8f0;border-radius:12px;margin:12px 0;background:#f8fafc">
+      <div><strong>Metric:</strong> BMI = weight (kg) / height² (m²)</div>
+      <div><strong>Imperial:</strong> BMI = 703 × weight (lb) / height² (in²)</div>
+    </div>
+    {% endif %}
+
+    <!-- AD: top-of-content -->
+    <div class="ad-slot ad--top" id="ad-top" data-format="leader" style="border:1px dashed #cbd5e1;min-height:90px;border-radius:12px;margin:16px 0;display:flex;align-items:center;justify-content:center">
+      <small style="position:absolute;top:6px;left:10px;opacity:.7">Ad</small>
+      <span>728×90 desktop / 320×50 mobile</span>
+    </div>
+
+    <article class="card" data-content-root style="border:1px solid #e2e8f0;border-radius:16px;padding:16px;background:#fff">
+      <p class="lede" style="font-size:18px;color:#0f172a">{{ intro }}</p>
+      <p>This tool is free, fast, and privacy-friendly. Enter your values and get results instantly.</p>
+
+      <!-- AD: in-article (moves after p2 or p3 via ads.js if you use it) -->
+      <div class="ad-slot" id="ad-in-article" data-format="mrec" style="border:1px dashed #cbd5e1;min-height:250px;border-radius:12px;margin:16px 0;display:flex;align-items:center;justify-content:center">
+        <small style="position:absolute;top:6px;left:10px;opacity:.7">Ad</small><span>300×250 / 336×280</span>
+      </div>
+
+      <section>
+        <h2>FAQs</h2>
+        {% for qa in faqs %}
+        <details style="border:1px solid #e2e8f0;border-radius:12px;padding:10px 12px;background:#fff;margin:8px 0">
+          <summary style="cursor:pointer;font-weight:600">{{ qa.question }}</summary>
+          <p>{{ qa.answer }}</p>
+        </details>
+        {% endfor %}
+      </section>
+    </article>
+
+    <aside class="sidebar" style="position:sticky;top:80px;margin-top:16px">
+      <div class="ad-slot ad--sidebar" id="ad-sidebar" data-format="skyscraper" style="border:1px dashed #cbd5e1;min-height:600px;border-radius:12px;margin:16px 0;display:flex;align-items:center;justify-content:center">
+        <small style="position:absolute;top:6px;left:10px;opacity:.7">Ad</small><span>300×600 / 160×600</span>
+      </div>
+      <div class="card" style="border:1px solid #e2e8f0;border-radius:16px;padding:16px;background:#fff">
+        <h3>Related tools</h3>
+        <ul>
+          {% for rel in related %}
+          <li><a href="/{{ rel.slug }}.html">{{ rel.title }}</a></li>
+          {% endfor %}
+        </ul>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="footer" style="border-top:1px solid #e2e8f0;margin-top:32px;padding:24px 16px;background:#fafafa;color:#475569">
+    <div class="container" style="display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between">
+      <div><strong>BMIBody</strong><br/>Better health calculators, simple and free.</div>
+      <div style="display:flex;gap:12px">
+        <a href="/privacy.html">Privacy</a>
+        <a href="/terms.html">Terms</a>
+        <a href="/sitemap.xml">Sitemap</a>
+      </div>
+    </div>
+    <p class="container" style="margin-top:12px;font-size:14px">© {{ lastmod[:4] }} BMIBody</p>
+  </footer>
+
+  <!-- Optional sticky mobile slot (empty until AdSense is added) -->
+  <div class="sticky-bottom" style="position:sticky;bottom:0">
+    <div class="ad-slot ad--sticky-mobile" id="ad-sticky-mobile" data-format="leader" style="display:none;border:1px dashed #cbd5e1;min-height:50px;border-radius:12px;margin:0;align-items:center;justify-content:center">
+      <small style="position:absolute;top:6px;left:10px;opacity:.7">Ad</small><span>320×50/100 mobile sticky</span>
+    </div>
+  </div>
+</body>
+</html>

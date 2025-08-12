@@ -1,0 +1,102 @@
+slug,title,h1,meta_description,keywords,topic,lang,template
+bmi-calculator,BMI Calculator,BMI Calculator,Calculate your Body Mass Index using metric or imperial units.,bmi calculator BMI health,bmi,en,calculator.html
+bmi-calculator-for-women,BMI Calculator for Women,BMI Calculator for Women,Estimate BMI tailored for women with quick guidance.,bmi for women female bmi,bmi,en,calculator.html
+bmi-calculator-for-men,BMI Calculator for Men,BMI Calculator for Men,Estimate BMI tailored for men with quick guidance.,bmi for men male bmi,bmi,en,calculator.html
+bmi-calculator-in-kg,BMI Calculator (kg/cm),BMI Calculator (kg/cm),Metric BMI calculator using kilograms and centimeters.,bmi in kg cm metric,bmi,en,calculator.html
+bmi-calculator-with-age,BMI Calculator with Age,BMI Calculator with Age,Calculate BMI considering age groups and ranges.,bmi with age range,bmi,en,calculator.html
+bmi-calculator-for-kids,BMI Calculator for Kids,BMI Calculator for Kids,Child and teen BMI calculator with age-specific ranges.,child bmi teen bmi,bmi,en,calculator.html
+bmi-calculator-for-athletes,BMI Calculator for Athletes,BMI Calculator for Athletes,BMI estimator with athlete caveats and guidance.,athlete bmi muscular,bmi,en,calculator.html
+bmi-calculator-for-seniors,BMI Calculator for Seniors,BMI Calculator for Seniors,BMI guidance for adults over 60.,senior bmi older adults,bmi,en,calculator.html
+bmi-calculator-by-country,BMI Calculator by Country,BMI Calculator by Country,Switch units and ranges common in your region.,country bmi ranges,bmi,en,calculator.html
+bmi-calculator-mobile-friendly,Mobile BMI Calculator,Mobile BMI Calculator,Lightweight BMI calculator optimized for phones.,mobile bmi fast,bmi,en,calculator.html
+bmi-calculator-offline,Offline BMI Calculator,Offline BMI Calculator,No-connection BMI calculator with cached assets.,offline bmi pwa,bmi,en,calculator.html
+bmi-calculator-printable,Printable BMI Chart,Printable BMI Chart,Printable BMI chart with ranges and categories.,printable bmi chart,bmi,en,calculator.html
+bmi-calculator-with-bmr,BMI + BMR Calculator,BMI + BMR Calculator,Estimate BMI and basal metabolic rate together.,bmr bmi combo,bmi,en,calculator.html
+bmi-calculator-2025,BMI Calculator 2025,BMI Calculator 2025,Current BMI equations and ranges for 2025.,bmi 2025 update,bmi,en,calculator.html
+bmi-calculator-metric,BMI Calculator (Metric),BMI Calculator (Metric),BMI with kg and cm only.,bmi metric kg cm,bmi,en,calculator.html
+bmi-calculator-imperial,BMI Calculator (Imperial),BMI Calculator (Imperial),BMI with pounds and inches only.,bmi imperial lb in,bmi,en,calculator.html
+healthy-bmi-range,Healthy BMI Range,Healthy BMI Range,Understand healthy BMI ranges and caveats.,healthy bmi ranges,bmi,en,calculator.html
+bmi-formula,BMI Formula,BMI Formula,BMI = weight / height² (or 703× for imperial).,bmi formula how to,bmi,en,calculator.html
+bmi-vs-body-fat,BMI vs Body Fat,BMI vs Body Fat,Compare BMI to body fat % and when to use each.,bmi vs body fat,bmi,en,calculator.html
+bmi-for-overweight,BMI for Overweight,BMI for Overweight,Guidance on BMI categories above 25.,overweight bmi help,bmi,en,calculator.html
+bmi-for-underweight,BMI for Underweight,BMI for Underweight,Guidance on BMI below 18.5.,underweight bmi help,bmi,en,calculator.html
+bmi-for-normal-range,BMI Normal Range,BMI Normal Range,What normal means and what to consider next.,normal bmi range,bmi,en,calculator.html
+bmi-for-obesity,BMI for Obesity,BMI for Obesity,Understand Class 1–3 obesity by BMI.,obesity bmi,bmi,en,calculator.html
+bmi-calculator-quick,BMI Quick Calculator,BMI Quick Calculator,Ultra fast BMI input and result.,fast bmi quick,bmi,en,calculator.html
+bmi-calculator-accessible,Accessible BMI Calculator,Accessible BMI Calculator,Keyboard and screen‑reader friendly BMI tool.,accessible bmi a11y,bmi,en,calculator.html
+bmi-calculator-simple,Simple BMI Calculator,Simple BMI Calculator,Minimal steps to get BMI instantly.,simple bmi minimal,bmi,en,calculator.html
+bmi-calculator-advanced,Advanced BMI Calculator,Advanced BMI Calculator,Advanced inputs and charts for BMI.,advanced bmi charts,bmi,en,calculator.html
+bmi-calculator-with-chart,BMI Calculator with Chart,BMI Calculator with Chart,See BMI on a chart with categories.,bmi chart result,bmi,en,calculator.html
+bmi-calculator-with-waist,BMI + Waist Calculator,BMI + Waist Calculator,Use BMI with waist measures for context.,bmi waist ratio,bmi,en,calculator.html
+bmi-calculator-with-goals,BMI with Goals,BMI with Goals,Track BMI change toward a goal.,bmi goal tracker,bmi,en,calculator.html
+bmi-calculator-for-women-kg,BMI for Women (kg/cm),BMI for Women (kg/cm),Metric BMI for women.,female bmi metric,bmi,en,calculator.html
+bmi-calculator-for-men-kg,BMI for Men (kg/cm),BMI for Men (kg/cm),Metric BMI for men.,male bmi metric,bmi,en,calculator.html
+bmi-calculator-for-women-lb,BMI for Women (lb/in),BMI for Women (lb/in),Imperial BMI for women.,female bmi imperial,bmi,en,calculator.html
+bmi-calculator-for-men-lb,BMI for Men (lb/in),BMI for Men (lb/in),Imperial BMI for men.,male bmi imperial,bmi,en,calculator.html
+bmi-calculator-with-units,BMI Unit Converter,BMI Unit Converter,Swap between metric and imperial easily.,bmi unit converter,bmi,en,calculator.html
+bmi-calculator-for-teens,BMI for Teens,BMI for Teens,Teen BMI guidance with caveats.,teen bmi,bmi,en,calculator.html
+bmi-calculator-for-pregnancy,BMI and Pregnancy,BMI and Pregnancy,How BMI interacts with pregnancy.,bmi pregnancy,bmi,en,calculator.html
+bmi-calculator-sri-lanka,BMI Calculator Sri Lanka,BMI Calculator Sri Lanka,Localized BMI guidance for Sri Lanka.,bmi sri lanka,bmi,en,calculator.html
+bmi-calculator-india,BMI Calculator India,BMI Calculator India,Localized BMI guidance for India.,bmi india,bmi,en,calculator.html
+bmi-calculator-uk,BMI Calculator UK,BMI Calculator UK,Localized BMI guidance for the UK.,bmi uk,bmi,en,calculator.html
+bmi-calculator-usa,BMI Calculator USA,BMI Calculator USA,Localized BMI guidance for the US.,bmi usa,bmi,en,calculator.html
+bmi-calculator-eu,BMI Calculator Europe,BMI Calculator Europe,Localized BMI guidance for Europe.,bmi europe,bmi,en,calculator.html
+bmi-calculator-spanish,BMI Calculator (Español),BMI Calculator (Español),Calculadora IMC en español.,calculadora imc,bmi,es,calculator.html
+bmi-calculator-french,BMI Calculator (Français),BMI Calculator (Français),Calcul IMC en français.,calcul imc,bmi,fr,calculator.html
+bmi-calculator-arabic,BMI Calculator (العربية),BMI Calculator (العربية),حاسبة مؤشر كتلة الجسم بالعربية.,imc arabic,bmi,ar,calculator.html
+bmi-calculator-hindi,BMI Calculator (Hindi),BMI Calculator (Hindi),बीएमआई कैलकुलेटर हिंदी में.,bmi hindi,bmi,hi,calculator.html
+bmi-calculator-portuguese,BMI Calculator (Português),BMI Calculator (Português),Calculadora IMC em português.,imc portugues,bmi,pt,calculator.html
+bmi-calculator-for-overweight,BMI for Overweight Adults,BMI for Overweight Adults,Guidance for BMI 25–29.9.,bmi overweight,bmi,en,calculator.html
+bmi-calculator-for-obese,BMI for Obese Adults,BMI for Obese Adults,Guidance for BMI ≥30.,bmi obese,bmi,en,calculator.html
+bmi-calculator-for-elderly,BMI for Elderly,BMI for Elderly,Older adult BMI discussion.,elderly bmi,bmi,en,calculator.html
+bmi-calculator-with-tips,BMI with Tips,BMI with Tips,BMI results with actionable advice.,bmi tips,bmi,en,calculator.html
+bmi-calculator-with-examples,BMI with Examples,BMI with Examples,Worked examples for BMI.,bmi examples,bmi,en,calculator.html
+bmi-calculator-zero-click,BMI Formula Answer Card,BMI Formula Answer Card,Short direct answer for snippets.,bmi snippet,bmi,en,calculator.html
+bmi-calculator-fast-load,Fast BMI (Lite),Fast BMI (Lite),Tiny bundle BMI calculator.,fast load bmi,bmi,en,calculator.html
+bmi-calculator-access,Privacy‑Friendly BMI,Privacy‑Friendly BMI,No cookies necessary.,privacy bmi,bmi,en,calculator.html
+bmi-calculator-chart-pdf,BMI Chart (PDF),BMI Chart (PDF),Downloadable BMI chart.,bmi pdf chart,bmi,en,calculator.html
+bmi-calculator-bulk,Bulk BMI Checker,Bulk BMI Checker,Paste a list and compute multiple BMIs.,bulk bmi,bmi,en,calculator.html
+bmi-calculator-api,BMI API Docs,BMI API Docs,Document a mock BMI API (SEO bait).,bmi api docs,bmi,en,calculator.html
+bmi-calculator-speed-test,Fastest BMI Tools,Fastest BMI Tools,Benchmark BMI tools (link bait).,bmi speed test,bmi,en,calculator.html
+bmi-statistics-2025,BMI Statistics 2025,BMI Statistics 2025,Stats & trends (updated annually).,bmi stats 2025,bmi,en,calculator.html
+bmi-by-age-group,BMI by Age Group,BMI by Age Group,How BMI distributions change by age.,bmi by age,bmi,en,calculator.html
+bmi-by-gender,BMI by Gender,BMI by Gender,How BMI varies by gender.,bmi by gender,bmi,en,calculator.html
+bmi-by-country-2025,BMI by Country (2025),BMI by Country (2025),Country comparison table.,bmi by country,bmi,en,calculator.html
+bmi-and-health-risks,BMI and Health Risks,BMI and Health Risks,Short risk overview linked to tools.,bmi risks,bmi,en,calculator.html
+bmi-and-fitness,BMI and Fitness,BMI and Fitness,Fitness tips connected to BMI results.,bmi fitness,bmi,en,calculator.html
+bmi-and-nutrition,BMI and Nutrition,BMI and Nutrition,Nutrition basics linked to results.,bmi nutrition,bmi,en,calculator.html
+bmi-for-vegans,BMI for Vegans,BMI for Vegans,BMI context for plant‑based diets.,bmi vegans,bmi,en,calculator.html
+bmi-for-vegetarians,BMI for Vegetarians,BMI for Vegetarians,Guidance for vegetarians.,bmi vegetarian,bmi,en,calculator.html
+bmi-for-keto,BMI and Keto,BMI and Keto,Keto context for BMI changes.,bmi keto,bmi,en,calculator.html
+bmi-for-runners,BMI for Runners,BMI for Runners,Runner‑specific BMI caveats.,bmi runners,bmi,en,calculator.html
+bmi-for-lifters,BMI for Weightlifters,BMI for Weightlifters,Lifter‑specific BMI caveats.,bmi lifters,bmi,en,calculator.html
+bmi-for-swimmers,BMI for Swimmers,BMI for Swimmers,Swimmer‑specific BMI caveats.,bmi swimmers,bmi,en,calculator.html
+bmi-for-cyclists,BMI for Cyclists,BMI for Cyclists,Cycling‑specific BMI caveats.,bmi cyclists,bmi,en,calculator.html
+bmi-for-office-workers,BMI for Office Workers,BMI for Office Workers,Sedentary lifestyle tips.,bmi office,bmi,en,calculator.html
+bmi-for-students,BMI for Students,BMI for Students,Student‑friendly guidance.,bmi students,bmi,en,calculator.html
+bmi-for-parents,BMI for Parents,BMI for Parents,Tips for parents tracking BMI.,bmi parents,bmi,en,calculator.html
+bmi-and-sleep,BMI and Sleep,BMI and Sleep,How sleep links to BMI.,bmi sleep,bmi,en,calculator.html
+bmi-and-stress,BMI and Stress,BMI and Stress,Stress effects on BMI.,bmi stress,bmi,en,calculator.html
+bmi-and-water,BMI and Water,BMI and Water,Hydration notes for BMI changes.,bmi hydration,bmi,en,calculator.html
+bmi-and-muscle,BMI and Muscle,BMI and Muscle,Muscle mass vs BMI.,bmi muscle,bmi,en,calculator.html
+bmi-and-fat,BMI and Fat,BMI and Fat,Adiposity vs BMI.,bmi fat,bmi,en,calculator.html
+bmi-ideal-weight,Ideal Weight Calculator,Ideal Weight Calculator,Estimate ideal weight ranges.,ideal weight bmi,bmi,en,calculator.html
+bmi-bmr-calorie,Calorie & BMR Tool,Calorie & BMR Tool,Daily calories via BMR/TEE.,calorie calculator,bmi,en,calculator.html
+bmi-macros,Macro Calculator,Macro Calculator,Macros by goal and BMI category.,macro calculator,bmi,en,calculator.html
+bmi-tdee,TDEE Calculator,TDEE Calculator,Total daily energy expenditure.,tdee calculator,bmi,en,calculator.html
+bmi-waist-hip,Waist‑to‑Hip Ratio,Waist‑to‑Hip Ratio,WHR calculator & guidance.,waist hip ratio,bmi,en,calculator.html
+bmi-body-fat,Body Fat Calculator,Body Fat Calculator,US Navy method body fat estimate.,body fat calculator,bmi,en,calculator.html
+bmi-ffmi,FFMI Calculator,FFMI Calculator,Fat‑free mass index estimate.,ffmi calculator,bmi,en,calculator.html
+bmi-children-percentile,Child BMI Percentile,Child BMI Percentile,Percentiles for children.,child bmi percentile,bmi,en,calculator.html
+bmi-z-score,BMI Z‑Score,BMI Z‑Score,Z‑score BMI tool.,bmi z score,bmi,en,calculator.html
+bmi-percentile,BMI Percentile,BMI Percentile,Percentile tool for BMI.,bmi percentile,bmi,en,calculator.html
+bmi-converter,BMI Unit Converter,BMI Unit Converter,"Swap lb↔kg, in↔cm easily.",bmi convert units,bmi,en,calculator.html
+bmi-tracker,BMI Tracker,BMI Tracker,Track BMI over time.,bmi tracker,bmi,en,calculator.html
+bmi-goal-date,BMI Goal Date Estimator,BMI Goal Date Estimator,Estimate date to reach target BMI.,bmi goal date,bmi,en,calculator.html
+bmi-health-tips,Health Tips by BMI,Health Tips by BMI,Tips based on your BMI zone.,bmi tips category,bmi,en,calculator.html
+bmi-community,Q&A: BMI Questions,Q&A: BMI Questions,Common BMI questions answered.,bmi faq qa,bmi,en,calculator.html
+bmi-quiz,BMI Quiz,BMI Quiz,Short quiz on BMI knowledge.,bmi quiz,bmi,en,calculator.html
+bmi-myths,BMI Myths,BMI Myths,Common myths about BMI.,bmi myths,bmi,en,calculator.html
+bmi-faq,BMI FAQs,BMI FAQs,Top questions about BMI.,bmi faq,bmi,en,calculator.html
+bmi-guide,BMI Guide,BMI Guide,In‑depth beginner’s guide to BMI.,bmi guide,bmi,en,calculator.html
+bmi-glossary,BMI Glossary,BMI Glossary,Terms and definitions for BMI.,bmi glossary,bmi,en,calculator.html

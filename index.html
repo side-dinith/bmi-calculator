@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BMI Calculator – Free Online Body Mass Index Tool</title>
+    <meta
+      name="description"
+      content="Calculate your BMI quickly using our free online BMI calculator. Learn what your body mass index means and track your weight trends over time."
+    />
+    <!-- Primary SEO tags -->
+    <link rel="canonical" href="https://bmibody.com/" />
+    <!-- hreflang annotations for international audiences -->
+    <link rel="alternate" href="https://bmibody.com/" hreflang="x-default" />
+    <link rel="alternate" href="https://bmibody.com/" hreflang="en" />
+    <link rel="alternate" href="https://bmibody.com/" hreflang="en-US" />
+    <link rel="alternate" href="https://bmibody.com/" hreflang="en-GB" />
+    <link rel="stylesheet" href="styles.css" />
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Chart.js for trend chart -->
+    <script defer src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script defer src="script.js"></script>
+    <!-- Google Analytics (GA4) -->
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-J6J2245ZB6"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      gtag("config", "G-J6J2245ZB6");
+    </script>
+    <!-- Ad placement helper -->
+    <script defer src="assets/js/ads.js"></script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "BMI Calculator",
+        "applicationCategory": "Calculator",
+        "operatingSystem": "All",
+        "url": "https://bmibody.com/",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How do I use this BMI calculator?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Enter your weight and height, choose units (metric or imperial), and click Calculate. The tool divides weight by height squared (adjusted for units) to give your BMI and category."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is BMI accurate for athletes?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "BMI does not distinguish between muscle and fat. Athletes and very muscular people may have a higher BMI without having excess body fat. Consider body fat %, waist circumference, and a medical assessment too."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is a healthy BMI range?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "For most adults, 18.5–24.9 is considered a healthy BMI. 25.0–29.9 is overweight, and 30.0+ is obesity. Ranges can vary by population—talk to a healthcare professional for context."
+            }
+          }
+        ]
+      }
+    </script>
+
+    <meta name="last-updated" content="2025-08-08" />
+  </head>
+  <body>
+    <!-- Header with navigation -->
+    <header>
+      <div class="container header-inner">
+        <a href="index.html" class="logo"
+          ><img src="assets/logo.svg" width="132" height="28" alt="BMI Body"
+        /></a>
+        <button
+          id="nav-toggle"
+          class="nav-toggle"
+          aria-label="Toggle navigation"
+        >
+          ☰
+        </button>
+        <nav id="nav-menu" class="nav-menu">
+          <ul>
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="bmi-info.html">BMI Info</a></li>
+            <li><a href="health-tips.html">Health Tips</a></li>
+            <li><a href="body-fat-calculator.html">Body Fat %</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Main content area -->
+    <main class="container">
+      <section class="calculator" aria-labelledby="bmi-title">
+        <h1 id="bmi-title">Calculate Your BMI</h1>
+        <p class="intro">
+          Use the form below to compute your Body Mass Index (BMI) and get
+          personalized health insights.
+        </p>
+        <!-- AD: top-of-content (leaderboard/resp) -->
+        <div class="ad-slot ad--top" id="ad-top" data-format="leader">
+          <small>Advertisement</small>
+          <span>Reserved for 728×90 (desktop) / 320×50 (mobile)</span>
+        </div>
+        <form
+          id="bmi-form"
+          class="calc-form"
+          aria-describedby="bmi-description"
+        >
+          <div id="bmi-description" class="visually-hidden">
+            Enter your height, weight, age, gender, activity level, and
+            ethnicity to calculate your BMI and receive tailored health tips.
+          </div>
+          <div class="form-row">
+            <label for="height">Height</label>
+            <input
+              type="number"
+              id="height"
+              min="0"
+              step="0.1"
+              required
+              placeholder="e.g. 170"
+            />
+            <select id="height-unit" aria-label="Height unit">
+              <option value="cm">cm</option>
+              <option value="inches">inches</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label for="weight">Weight</label>
+            <input
+              type="number"
+              id="weight"
+              min="0"
+              step="0.1"
+              required
+              placeholder="e.g. 65"
+            />
+            <select id="weight-unit" aria-label="Weight unit">
+              <option value="kg">kg</option>
+              <option value="lbs">lbs</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label for="age">Age</label>
+            <input
+              type="number"
+              id="age"
+              min="0"
+              step="1"
+              placeholder="e.g. 30"
+            />
+          </div>
+          <div class="form-row">
+            <label for="gender">Gender</label>
+            <select id="gender">
+              <option value="">Select</option>
+              <option value="male">Male</option>
+              <option value="female">Female</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label for="activity">Activity Level</label>
+            <select id="activity">
+              <option value="">Select</option>
+              <option value="sedentary">Sedentary</option>
+              <option value="light">Lightly active</option>
+              <option value="moderate">Moderately active</option>
+              <option value="very">Very active</option>
+              <option value="athlete">Athlete</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label for="ethnicity">Ethnicity</label>
+            <select id="ethnicity">
+              <option value="">Select</option>
+              <option value="asian">Asian</option>
+              <option value="african">African</option>
+              <option value="caucasian">Caucasian</option>
+              <option value="hispanic">Hispanic</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+          <button type="submit" class="btn-primary">Calculate</button>
+        </form>
+        <div id="result" class="result" aria-live="polite"></div>
+        <div id="trend-container" class="trend-container">
+          <h2>Your BMI Trend</h2>
+          <canvas
+            id="trendChart"
+            width="400"
+            height="200"
+            aria-label="BMI trend chart"
+          ></canvas>
+        </div>
+      </section>
+
+      <!-- Additional informational sections -->
+      <section class="info-section">
+        <h2>What is BMI?</h2>
+        <p>
+          BMI (Body Mass Index) is a simple calculation that uses your height
+          and weight to estimate body fat. It is a widely used tool to assess
+          whether you’re underweight, a healthy weight, overweight or obese. You
+          can <a href="bmi-info.html">learn more about BMI</a> and understand
+          its limitations.
+        </p>
+      </section>
+      <section class="info-section">
+        <h2>Start Your Health Journey</h2>
+        <p>
+          Explore our <a href="health-tips.html">health tips</a> and curated
+          product recommendations to support your wellness goals. Whether you're
+          looking to maintain a healthy weight or start a new fitness program,
+          we've got resources to help you succeed.
+        </p>
+      </section>
+
+      <!-- AD: in‑article (medium rectangle) -->
+      <div class="ad-slot" id="ad-in-article" data-format="mrec">
+        <small>Advertisement</small>
+        <span>Reserved for 300×250/336×280</span>
+      </div>
+      <!-- Auto-generated FAQ -->
+      <section class="faq" aria-labelledby="faq-title">
+        <h2 id="faq-title">BMI Calculator FAQs</h2>
+        <div class="faq-item">
+          <h3>How do I use this BMI calculator?</h3>
+          <p>
+            Enter your weight and height, choose units (metric or imperial), and
+            click Calculate. The tool divides weight by height squared (adjusted
+            for units) to give your BMI and category.
+          </p>
+        </div>
+        <div class="faq-item">
+          <h3>Is BMI accurate for athletes?</h3>
+          <p>
+            BMI does not distinguish between muscle and fat. Athletes and very
+            muscular people may have a higher BMI without having excess body
+            fat. Consider body fat %, waist circumference, and a medical
+            assessment too.
+          </p>
+        </div>
+        <div class="faq-item">
+          <h3>What is a healthy BMI range?</h3>
+          <p>
+            For most adults, 18.5–24.9 is considered a healthy BMI. 25.0–29.9 is
+            overweight, and 30.0+ is obesity. Ranges can vary by population—talk
+            to a healthcare professional for context.
+          </p>
+        </div>
+      </section>
+
+      <!-- Auto-inserted Related Tools (Internal Linking) -->
+      <section class="related-tools" aria-labelledby="related-tools-title">
+        <h2 id="related-tools-title">Related calculators & guides</h2>
+        <ul>
+          <li><a href="index.html">BMI Calculator (standard)</a></li>
+          <li><a href="body-fat-calculator.html">Body Fat Calculator</a></li>
+          <li><a href="bmi-info.html">BMI Information & Guide</a></li>
+          <li><a href="health-tips.html">Healthy Weight Tips</a></li>
+        </ul>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <p>&copy; 2025 BMI Calculator. All rights reserved.</p>
+        <p class="small-text">
+          <a href="privacy.html">Privacy Policy</a> |
+          <a href="terms.html">Terms of Service</a>
+        </p>
+        <p class="disclaimer">
+          Disclaimer: The information provided on this site is for educational
+          purposes only and should not be considered medical advice. Always
+          consult with a healthcare professional.
+        </p>
+      </div>
+    </footer>
+    <!-- Mobile sticky ad placeholder (disabled by default) -->
+    <div class="sticky-bottom">
+      <div
+        class="ad-slot ad--sticky-mobile"
+        id="ad-sticky-mobile"
+        data-format="leader"
+      >
+        <small>Advertisement</small>
+        <span>Reserved for 320×50 mobile sticky</span>
+      </div>
+    </div>
+  </body>
+</html>

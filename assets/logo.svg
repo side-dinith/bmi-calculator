@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Minimal logo for BMIBody
+  This design uses a blue badge for "BMI" and dark text for "Body". The file is small to avoid impacting load times.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="132" height="28" viewBox="0 0 132 28" aria-label="BMI Body">
+  <rect rx="8" ry="8" width="36" height="28" fill="#0ea5e9" />
+  <text x="9" y="19" font-family="Inter, Arial, Helvetica, sans-serif" font-weight="800" font-size="14" fill="#ffffff">BMI</text>
+  <text x="44" y="19" font-family="Inter, Arial, Helvetica, sans-serif" font-weight="700" font-size="16" fill="#0f172a">Body</text>
+</svg>
